@@ -1,0 +1,21 @@
+<html>
+<head>
+<title>Internal Java Script</title>
+	<script>
+		function withinMessage(){
+			alert("This is Internal Java Script");
+		}
+	</script>
+</head>
+<body>
+	<h1>Java Script Embedding Example</h1>
+	<button onclick="withinMessage()">
+		Internal JS
+	</button>
+	<br></br>
+	<button onclick="outsideMessage()">
+		External JS
+	</button>
+	<script src="Externalmsg.js"></script>
+</body>
+</html>

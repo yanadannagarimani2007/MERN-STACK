@@ -1,0 +1,11 @@
+var StudentName = "Mani";
+var Age = 18;
+var Present = true;
+var data1 = "Hello";
+data1 = 466;
+var data2 = "Typescript";
+console.log(StudentName);
+console.log(Age);
+console.log(Present);
+console.log(data1);
+console.log(data2);

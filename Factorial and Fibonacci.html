@@ -1,0 +1,42 @@
+<html>
+<head>
+  <title>Factorial and Fibonacci</title>
+</head>
+<body>
+  <h2>Factorial Calculator</h2>
+  <input type="number" id="factInput" placeholder="Enter a number">
+  <button onclick="Factorial()">Go Factorial</button>
+  <p id="factResult"></p>
+
+  <h2>Fibonacci Sequence</h2>
+  <input type="number" id="fibInput" placeholder="Enter a number">
+  <button onclick="generateFibonacci()">Go Fibonacci</button>
+  <p id="fibResult"></p>
+
+  <script>
+    function factorial(n) {
+      if (n === 0 || n === 1) return 1;
+      return n * factorial(n - 1);
+    }
+
+    function Factorial() {
+      let num = document.getElementById("factInput").value;
+      let result = factorial(Number(num));
+      document.getElementById("factResult").innerText = "Factorial: " + result;
+    }
+    function fibonacci(n) {
+      let seq = [0, 1];
+      for (let i = 2; i < n; i++) {
+        seq[i] = seq[i - 1] + seq[i - 2];
+      }
+      return seq.slice(0, n);
+    }
+
+    function generateFibonacci() {
+      let num = document.getElementById("fibInput").value;
+      let result = fibonacci(Number(num));
+      document.getElementById("fibResult").innerText = "Fibonacci: " + result.join(", ");
+    }
+  </script>
+</body>
+</html>

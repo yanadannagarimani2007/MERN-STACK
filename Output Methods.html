@@ -1,0 +1,36 @@
+<html>
+<head>
+	<title>Java Script Output Methods</title>
+	<script>
+		function ShowAlert(){
+			alert("This output is displayed using alert()");
+		}
+		function writeDocument(){
+			document.write("This output is displayed using document.write()");
+		}
+		function ShowInnerHTML(){
+			document.getElementById("output").innerHTML=
+				"This output is displayed using innerHTML()";
+		}
+		function ShowConsole(){
+			console.log("This output is displayed using console.log()");
+		}
+	</script>
+</head>
+<body>
+	<h1>Different ways of Displaying Output in Java Script</h1>
+	<button onclick="ShowAlert()">
+		Alert Output Method</button>
+	<br></br>
+	<button onclick="writeDocument()">
+		Document.write Output Method</button>
+	<br></br>
+	<button onclick="ShowInnerHTML()">
+		Document.getElementById Output Method</button>
+	<p id="output"></p>
+	<br></br>
+	<button onclick="ShowConsole()">
+		Console.log Output Method</button>
+	<br></br>
+</body>
+</html>
